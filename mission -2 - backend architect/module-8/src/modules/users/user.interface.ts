@@ -4,3 +4,9 @@ export interface IUser {
     password: string;
     age?: number | null;
 }
+export interface UUser {
+    name?: string;
+    password?: string;
+    age?: number | null;
+    is_Active?: boolean;
+}
