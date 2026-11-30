@@ -4,7 +4,6 @@ import express, {
     type Response,
 } from "express";
 
-import { pool } from "./db";
 import { userRoute } from "./modules/users/user.route";
 
 const app: Application = express();
