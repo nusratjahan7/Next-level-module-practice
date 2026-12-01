@@ -1,6 +1,7 @@
 import bcrypt from "bcryptjs";
 import { pool } from "../../db";
 import jwt from "jsonwebtoken";
+import config from "../../config";
 
 const loginUserIntoDB = async (payload: {
     email: string;
@@ -42,7 +43,7 @@ const loginUserIntoDB = async (payload: {
         email: user.rows[0].email,
     };
 
-    const accessToken = jwt.sign(jwtPayload, "tckrADwI5Ha9Ko1oXSK5hg", {
+    const accessToken = jwt.sign(jwtPayload, config.jwt_secret, {
         expiresIn: "1d",
     });
     return { accessToken, user: user.rows[0] };
