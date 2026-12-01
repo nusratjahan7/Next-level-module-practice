@@ -16,7 +16,7 @@ router.post("/", userController.createUser);
 
 //* show all users
 
-router.get("/", auth, userController.getAllUser);
+router.get("/", auth("admin", "agent"), userController.getAllUser);
 
 //* show user by id
 
