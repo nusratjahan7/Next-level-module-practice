@@ -12,7 +12,7 @@ const createUserIntoDB = async (payload: IUser) => {
 
     const result = await pool.query(
         `
-        INSERT INTO users (name, email, password, age, role)
+        INSERT INTO public.users (name, email, password, age, role)
         VALUES ($1, $2, $3, $4, COALESCE($5, 'user')) RETURNING * 
         `,
         [name, email, hashPassword, age, role],
@@ -23,14 +23,14 @@ const createUserIntoDB = async (payload: IUser) => {
 };
 
 const getAllUsersFromDB = async () => {
-    const result = await pool.query(`SELECT * FROM users`);
+    const result = await pool.query(`SELECT * FROM public.users`);
     return result;
 };
 
 const getSignleUserFromDB = async (id: string) => {
     const result = await pool.query(
         `
-            SELECT * FROM users
+            SELECT * FROM public.users
             WHERE id = $1;
         `,
         [id],
@@ -42,7 +42,7 @@ const updateUserFromDB = async (payload: UUser, id: string) => {
     const { name, password, age, is_Active } = payload;
     const result = await pool.query(
         `
-            UPDATE users 
+            UPDATE public.users 
             SET
             name = COALESCE($1, name),
             password = COALESCE($2, password),
@@ -58,7 +58,7 @@ const updateUserFromDB = async (payload: UUser, id: string) => {
 const deleteUserFromDB = async (id: string) => {
     const result = await pool.query(
         `
-            DELETE FROM users WHERE id=$1
+            DELETE FROM public.users WHERE id=$1
             `,
         [id],
     );

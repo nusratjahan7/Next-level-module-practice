@@ -1,92 +1,90 @@
 
-Method : GET |  URl : /api/v1/users | Time : 1796115990190
+Method : GET |  URl : / | Time : 1796446867227
 
-Method : GET |  URl : /api/v1/users | Time : 1796115991341
+Method : GET |  URl : /favicon.ico | Time : 1796446867326
 
-Method : GET |  URl : /api/v1/users | Time : 1796116478221
+Method : GET |  URl : /api/v1/users | Time : 1796446918728
 
-Method : GET |  URl : /api/v1/users | Time : 1796116988796
+Method : POST |  URl : /api/v1/auth/login | Time : 1796446960499
 
-Method : GET |  URl : /api/v1/users | Time : 1796117001933
+Method : POST |  URl : /api/v1/auth/login | Time : 1796446965478
 
-Method : GET |  URl : /api/v1/users | Time : 1796117008677
+Method : POST |  URl : /api/v1/auth/login | Time : 1796446977911
 
-Method : GET |  URl : /api/v1/users | Time : 1796117540631
+Method : GET |  URl : /v1/users | Time : 1796446986323
 
-Method : GET |  URl : /api/v1/users | Time : 1796117588300
+Method : GET |  URl : /api/v1/users | Time : 1796446992155
 
-Method : GET |  URl : /api/v1/users | Time : 1796121758447
+Method : POST |  URl : /api/v1/auth/login | Time : 1796446998292
 
-Method : GET |  URl : /api/v1/users | Time : 1796122552904
+Method : POST |  URl : /v1/users | Time : 1796447118684
 
-Method : GET |  URl : /api/v1/users | Time : 1796124942030
+Method : POST |  URl : /v1/users | Time : 1796447123064
 
-Method : GET |  URl : /api/v1/users | Time : 1796124949941
+Method : POST |  URl : /v1/users | Time : 1796447198904
 
-Method : POST |  URl : /api/v1/users | Time : 1796125229203
+Method : POST |  URl : /v1/users | Time : 1796447305280
 
-Method : POST |  URl : /api/v1/users | Time : 1796125269859
+Method : POST |  URl : /v1/users | Time : 1796447370073
 
-Method : POST |  URl : /api/v1/users | Time : 1796125361447
+Method : POST |  URl : /v1/users | Time : 1796447371469
 
-Method : POST |  URl : /api/v1/users | Time : 1796125384821
+Method : GET |  URl : / | Time : 1796447377529
 
-Method : POST |  URl : /api/v1/users | Time : 1796125396475
+Method : GET |  URl : / | Time : 1796447378276
 
-Method : POST |  URl : /api/v1/users | Time : 1796125431442
+Method : GET |  URl : / | Time : 1796447378867
 
-Method : POST |  URl : /api/v1/users | Time : 1796125575894
+Method : GET |  URl : /api/v1/users | Time : 1796447382497
 
-Method : POST |  URl : /api/v1/users | Time : 1796125641341
+Method : GET |  URl : /v1/users | Time : 1796447387395
 
-Method : GET |  URl : /api/v1/users | Time : 1796125740075
+Method : POST |  URl : /api/v1/users | Time : 1796447460314
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796125748237
+Method : POST |  URl : /api/v1/users | Time : 1796447727062
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796125781948
+Method : POST |  URl : /api/v1/auth/login | Time : 1796448665962
 
-Method : GET |  URl : /api/v1/users | Time : 1796125800051
+Method : POST |  URl : /api/v1/auth/login | Time : 1796448678454
 
-Method : GET |  URl : /api/v1/users | Time : 1796125802004
+Method : POST |  URl : /api/v1/auth/login | Time : 1796448729047
 
-Method : GET |  URl : /api/v1/users | Time : 1796125807930
+Method : GET |  URl : /api/v1/users | Time : 1796448811536
 
-Method : GET |  URl : /api/v1/users/8 | Time : 1796125848519
+Method : GET |  URl : /api/v1/users | Time : 1796448813755
 
-Method : GET |  URl : /api/v1/users/8 | Time : 1796125860694
+Method : GET |  URl : /api/v1/users | Time : 1796448903773
 
-Method : GET |  URl : /api/v1/users/8 | Time : 1796125878245
+Method : GET |  URl : /api/v1/users | Time : 1796448927537
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796125882167
+Method : GET |  URl : /api/v1/users | Time : 1796448932217
 
-Method : GET |  URl : /api/v1/users/8 | Time : 1796125902229
+Method : GET |  URl : /api/v1/users | Time : 1796448936178
 
-Method : GET |  URl : /api/v1/users | Time : 1796125927763
+Method : GET |  URl : /api/v1/users | Time : 1796448943480
 
-Method : GET |  URl : /api/v1/users | Time : 1796125943319
+Method : POST |  URl : /api/v1/auth/login | Time : 1796448946428
 
-Method : GET |  URl : /api/v1/users | Time : 1796125949506
+Method : GET |  URl : /api/v1/users | Time : 1796448959798
 
-Method : GET |  URl : /api/v1/users | Time : 1796125954812
+Method : POST |  URl : /api/v1/auth/login | Time : 1796448977651
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796125975076
+Method : GET |  URl : /api/v1/users | Time : 1796449006196
 
-Method : GET |  URl : /api/v1/users | Time : 1796125988967
+Method : POST |  URl : /api/v1/auth/login | Time : 1796449052442
 
-Method : GET |  URl : /api/v1/users | Time : 1796126000450
+Method : GET |  URl : /api/v1/users | Time : 1796449055576
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796126040265
+Method : GET |  URl : /api/v1/users | Time : 1796449061593
 
-Method : GET |  URl : /api/v1/users | Time : 1796126054807
+Method : POST |  URl : /api/v1/users | Time : 1796449112269
 
-Method : GET |  URl : /api/v1/users | Time : 1796126097168
+Method : POST |  URl : /api/v1/auth/login | Time : 1796449144950
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796126101538
+Method : GET |  URl : /api/v1/users | Time : 1796449166944
 
-Method : GET |  URl : /api/v1/users | Time : 1796126117462
+Method : POST |  URl : /api/v1/auth/login | Time : 1796449396614
 
-Method : GET |  URl : /api/v1/users | Time : 1796126225930
+Method : POST |  URl : /api/v1/auth/login | Time : 1796449414740
 
-Method : POST |  URl : /api/v1/auth/login | Time : 1796126230119
-
-Method : GET |  URl : /api/v1/users | Time : 1796126241035
+Method : GET |  URl : /api/v1/users | Time : 1796449432958

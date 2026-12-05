@@ -4,7 +4,7 @@ import fs from "fs";
 const logger = async (req: Request, res: Response, next: NextFunction) => {
     const log = `\nMethod : ${req.method} |  URl : ${req.url} | Time : ${Date.now()}\n`;
     fs.appendFile("logger.txt", log, (err) => {
-        console.log(err);
+        if (err) console.error(err);
     });
     next();
 };

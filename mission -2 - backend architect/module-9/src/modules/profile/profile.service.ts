@@ -5,7 +5,7 @@ const createProfileIntodB = async (payload: any) => {
 
     const user = await pool.query(
         `
-        SELECT * FROM users
+        SELECT * FROM public.users
         WHERE id = $1
     `,
         [user_id],
@@ -17,7 +17,7 @@ const createProfileIntodB = async (payload: any) => {
 
     const result = await pool.query(
         `
-        INSERT INTO profile (user_id, bio, adress, phone, gender)
+        INSERT INTO public.profile (user_id, bio, adress, phone, gender)
         VALUES ($1, $2, $3, $4, $5) RETURNING *
         `,
         [user_id, bio, adress, phone, gender],
