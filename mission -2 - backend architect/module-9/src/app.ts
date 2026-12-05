@@ -9,9 +9,18 @@ import { profileRoute } from "./modules/profile/profile.route";
 import { authRoute } from "./modules/auth/auth.route";
 import fs from "fs";
 import logger from "./middleware/logger";
+import globalErrorHandler from "./middleware/globalErrorHandler";
+
+import cors from "cors";
 
 const app: Application = express();
 
+const corsOptions = {
+    origin: "http://localhost:5000",
+    optionsSuccessStatus: 200,
+};
+
+app.use(cors(corsOptions));
 app.use(express.json());
 app.use(express.text());
 app.use(express.urlencoded({ extended: true }));
@@ -32,5 +41,8 @@ app.get("/", (req: Request, res: Response) => {
 app.use("/api/v1/users", userRoute);
 app.use("/api/v1/profiles", profileRoute);
 app.use("/api/v1/auth", authRoute);
+
+// Global Error Handling Middleware
+app.use(globalErrorHandler);
 
 export default app;
